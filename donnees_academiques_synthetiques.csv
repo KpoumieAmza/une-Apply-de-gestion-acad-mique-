@@ -1,0 +1,1501 @@
+id_etudiant,filiere,niveau,note_moyenne,taux_presence,participation_projets,age,reussite
+1,SDIA,M2,10.72,77.32,1,27,0
+2,Télécommunications,L1,10.37,70.86,2,20,0
+3,Génie Civil,M2,13.9,58.01,5,21,1
+4,SDIA,M2,10.65,58.55,1,23,0
+5,Génie Mécanique,L3,15.05,70.91,3,25,1
+6,Génie Civil,L2,19.99,87.86,5,26,1
+7,Génie Civil,L1,11.11,94.9,5,27,1
+8,SDIA,L3,12.46,54.21,1,22,0
+9,Génie Electrique,L2,13.14,69.66,4,22,1
+10,Génie Mécanique,L2,17.43,55.01,1,24,1
+11,SDIA,M1,11.75,50.83,2,27,0
+12,Génie Mécanique,L1,9.51,83.09,2,20,0
+13,Génie Mécanique,L2,8.2,80.12,5,19,0
+14,Génie Civil,L3,11.83,58.15,5,23,0
+15,Télécommunications,M1,10.65,61.69,1,21,0
+16,Génie Mécanique,L1,18.03,51.19,2,18,1
+17,Génie Industriel,M2,17.31,91.75,2,18,1
+18,Génie Civil,L3,8.9,98.73,4,27,0
+19,Génie Electrique,L2,9.87,56.77,3,22,0
+20,Télécommunications,L2,12.22,61.57,4,24,0
+21,Génie Industriel,L3,16.19,93.42,0,17,1
+22,Génie Industriel,L2,12.17,96.32,4,27,1
+23,Génie Electrique,M1,10.06,70.98,1,22,0
+24,Télécommunications,L1,11.82,52.53,3,18,0
+25,Génie Civil,M1,10.11,51.97,1,18,0
+26,Génie Informatique,L2,13.81,78.7,0,23,1
+27,Télécommunications,M2,9.87,69.64,3,26,0
+28,Génie Electrique,L1,10.47,51.43,5,17,0
+29,Génie Industriel,L1,15.49,79.16,2,22,1
+30,Génie Civil,L3,9.69,50.57,4,23,0
+31,Télécommunications,L3,7.66,89.37,1,24,0
+32,Génie Informatique,M2,12.28,65.32,0,23,0
+33,Génie Informatique,L1,10.92,52.01,2,22,0
+34,Génie Mécanique,M2,13.53,79.42,4,25,1
+35,Génie Mécanique,L3,12.95,69.88,2,19,1
+36,SDIA,L3,11.9,98.69,4,27,1
+37,Génie Electrique,L1,11.82,77.21,5,22,0
+38,Télécommunications,M1,9.79,63.76,3,20,0
+39,Télécommunications,L2,12.25,85.47,2,18,1
+40,SDIA,L3,14.64,63.57,2,17,1
+41,Génie Industriel,L3,9.08,95.21,2,17,0
+42,Génie Industriel,M1,11.98,68.74,3,27,0
+43,SDIA,M1,15.12,77.49,0,26,1
+44,Génie Industriel,M2,13.52,52.53,4,19,1
+45,Génie Mécanique,M2,15.93,71.31,5,20,1
+46,Télécommunications,L2,10.3,91.62,2,18,0
+47,SDIA,L2,6.51,90.28,3,27,0
+48,Télécommunications,L1,12.6,61.22,0,27,0
+49,Génie Informatique,M2,13.09,61.3,4,27,1
+50,Génie Mécanique,L3,16.11,90.87,3,17,1
+51,Génie Civil,M2,15.56,96.52,5,20,1
+52,Génie Mécanique,L3,13.61,54.77,5,23,1
+53,SDIA,M1,14.3,72.5,4,26,1
+54,Génie Civil,M2,11.42,66.87,2,27,0
+55,Génie Informatique,M1,8.34,93.53,5,22,0
+56,SDIA,L2,12.35,54.18,0,22,0
+57,Génie Electrique,L2,14.95,60.56,3,27,1
+58,Télécommunications,L1,13.97,87.62,0,25,1
+59,Génie Informatique,M2,14.5,52.56,2,18,1
+60,Télécommunications,M1,10.72,74.63,0,20,0
+61,Génie Industriel,L3,11.2,72.11,0,21,0
+62,Génie Electrique,L2,13.45,66.72,1,17,1
+63,Génie Electrique,L2,10.36,69.73,0,24,0
+64,Génie Informatique,L3,10.45,76.5,4,24,0
+65,Génie Electrique,M1,12.89,58.07,3,22,0
+66,Génie Civil,M1,14.28,78.6,1,21,1
+67,Génie Electrique,M2,11.4,90.27,3,24,0
+68,Télécommunications,M2,8.51,88.01,3,19,0
+69,Télécommunications,L1,9.79,57.69,2,19,0
+70,SDIA,L2,12.61,57.46,2,18,0
+71,Télécommunications,M2,12.57,63.41,1,21,0
+72,SDIA,M1,12.72,68.05,5,19,1
+73,Télécommunications,L3,13.56,70.42,2,19,1
+74,Génie Civil,M1,12.02,83.98,2,22,0
+75,SDIA,L2,12.8,52.83,2,24,0
+76,Génie Mécanique,M1,11.86,51.73,3,18,0
+77,Génie Industriel,L1,15.45,69.6,1,20,1
+78,Génie Informatique,L2,16.3,84.86,3,27,1
+79,Télécommunications,L3,8.43,59.67,4,23,0
+80,Génie Electrique,L1,11.23,82.08,3,17,0
+81,Télécommunications,L2,12.1,62.99,4,17,0
+82,Génie Electrique,L3,11.2,94.3,0,26,0
+83,Génie Industriel,L1,17.38,94.78,0,23,1
+84,Génie Industriel,L1,12.67,64.86,4,23,0
+85,Génie Industriel,L2,9.58,61.5,4,17,0
+86,Génie Electrique,M2,13.79,70.57,3,17,1
+87,Télécommunications,L1,12.81,62.03,4,20,0
+88,Génie Industriel,L1,12.91,83.62,1,21,1
+89,Génie Civil,L3,17.42,91.3,0,21,1
+90,SDIA,M1,13.05,83.65,0,20,1
+91,Génie Electrique,L2,11.09,91.22,5,24,0
+92,Génie Electrique,L2,6.13,69.85,4,23,0
+93,Télécommunications,M2,11.5,57.82,2,25,0
+94,Génie Electrique,M2,15.92,86.9,2,23,1
+95,Génie Electrique,L2,11.73,68.02,4,26,0
+96,Génie Industriel,M2,5.28,83.56,1,17,0
+97,Télécommunications,L3,10.5,63.53,2,23,0
+98,Génie Industriel,L2,14.98,54.06,5,17,1
+99,SDIA,M2,13.64,99.63,4,23,1
+100,SDIA,L2,9.48,57.81,1,26,0
+101,Génie Industriel,M1,10.3,99.42,1,24,0
+102,SDIA,L1,10.77,98.86,3,27,0
+103,Télécommunications,L2,10.01,89.69,1,25,0
+104,Génie Informatique,L1,5.91,82.97,2,19,0
+105,Génie Industriel,M2,14.29,78.89,2,20,1
+106,Génie Civil,L1,15.77,93.31,4,20,1
+107,Génie Civil,L2,7.44,64.47,4,25,0
+108,Génie Electrique,M1,15.73,73.38,1,23,1
+109,SDIA,M2,11.69,80.97,5,19,0
+110,Génie Civil,L2,15.68,70.56,0,26,1
+111,Génie Electrique,M2,12.11,71.37,3,21,0
+112,Génie Informatique,L3,12.41,66.51,0,23,0
+113,Télécommunications,L1,13.12,78.21,1,24,1
+114,Télécommunications,L3,9.63,92.53,1,17,0
+115,Télécommunications,L2,15.58,60.08,0,18,1
+116,Génie Civil,M1,8.64,96.72,3,23,0
+117,Génie Informatique,M2,10.79,84.45,0,27,0
+118,Génie Civil,L1,13.57,91.16,4,18,1
+119,SDIA,M2,10.47,77.81,2,23,0
+120,Génie Civil,L2,14.33,88.98,5,25,1
+121,Génie Informatique,M2,16.13,50.81,4,27,1
+122,Génie Informatique,L1,15.04,90.92,2,18,1
+123,SDIA,L2,6.19,52.01,5,23,0
+124,Génie Informatique,M2,12.38,94.5,5,20,1
+125,Génie Informatique,M1,15.09,99.6,5,27,1
+126,Télécommunications,L2,8.05,64.7,1,18,0
+127,SDIA,L2,14.17,60.52,5,23,1
+128,Génie Mécanique,M1,14.0,88.27,3,21,1
+129,Génie Mécanique,L3,8.36,62.65,0,17,0
+130,Génie Informatique,L1,14.5,93.28,3,21,1
+131,Génie Mécanique,L3,12.82,55.14,0,19,0
+132,Génie Mécanique,M2,13.95,56.3,4,23,1
+133,Génie Informatique,M1,9.1,98.96,4,22,0
+134,Génie Mécanique,L3,12.45,83.69,0,24,0
+135,Génie Civil,L2,6.89,92.34,3,21,0
+136,Génie Electrique,M2,5.17,66.22,0,18,0
+137,SDIA,M2,12.42,83.82,5,25,1
+138,Génie Electrique,L3,15.3,79.71,1,27,1
+139,Génie Informatique,L3,12.76,80.16,4,24,1
+140,Télécommunications,M1,11.81,84.13,1,22,0
+141,SDIA,L1,11.44,78.77,5,26,0
+142,Génie Informatique,L3,9.17,71.45,5,23,0
+143,Télécommunications,L3,11.33,63.8,4,25,0
+144,Génie Electrique,L2,13.27,88.43,4,23,1
+145,Génie Informatique,M2,10.69,61.31,5,19,0
+146,SDIA,L1,14.25,84.62,2,22,1
+147,SDIA,L2,12.59,61.67,1,27,0
+148,Génie Industriel,M1,12.95,81.27,1,27,1
+149,Génie Civil,M1,14.67,87.35,2,23,1
+150,Génie Mécanique,L3,10.42,60.94,3,18,0
+151,Télécommunications,L3,13.98,53.0,1,19,1
+152,Génie Industriel,M1,10.84,56.55,0,20,0
+153,Génie Mécanique,L3,13.02,80.3,5,26,1
+154,Génie Mécanique,L1,10.06,92.47,5,22,0
+155,Génie Informatique,L3,9.27,52.25,2,17,0
+156,Génie Mécanique,M2,12.28,86.71,1,25,1
+157,Génie Civil,L3,6.34,67.07,3,21,0
+158,SDIA,L2,11.11,73.93,1,23,0
+159,Génie Industriel,L1,7.18,96.44,5,25,0
+160,Génie Mécanique,L2,14.34,66.6,4,25,1
+161,Génie Informatique,L2,15.15,73.27,0,17,1
+162,Génie Civil,M2,9.41,50.68,2,17,0
+163,Génie Electrique,L1,13.28,54.08,4,19,0
+164,SDIA,L1,14.7,62.93,3,22,1
+165,SDIA,L1,14.71,51.39,4,18,1
+166,Génie Industriel,L1,12.64,81.57,4,26,1
+167,SDIA,L1,14.2,71.32,3,27,1
+168,Génie Mécanique,M2,10.05,77.41,4,17,0
+169,Génie Informatique,L3,12.25,58.73,2,17,0
+170,SDIA,L2,10.6,64.8,5,21,0
+171,SDIA,L1,9.8,83.19,1,20,0
+172,Génie Electrique,L3,12.11,98.27,4,17,1
+173,Génie Electrique,L3,13.04,52.52,2,20,0
+174,Télécommunications,L2,15.49,94.52,1,19,1
+175,Génie Civil,M2,12.8,78.84,1,18,1
+176,Génie Mécanique,M1,13.93,78.2,4,25,1
+177,SDIA,M1,13.96,75.01,2,27,1
+178,SDIA,L3,20.0,53.47,5,17,1
+179,Génie Informatique,L2,6.57,54.49,4,23,0
+180,Télécommunications,M1,9.94,80.05,3,20,0
+181,Génie Civil,L3,16.42,67.05,1,21,1
+182,Télécommunications,M2,10.94,95.86,4,26,0
+183,Génie Industriel,M1,14.66,70.33,1,21,1
+184,Génie Civil,L3,12.69,57.16,2,17,0
+185,SDIA,L3,18.32,85.74,0,22,1
+186,SDIA,L1,8.66,64.67,4,25,0
+187,Génie Civil,M2,15.67,76.27,5,18,1
+188,SDIA,L1,17.25,84.89,4,23,1
+189,Génie Mécanique,L2,8.96,95.01,1,22,0
+190,Génie Civil,L1,14.35,89.61,2,21,1
+191,Télécommunications,L1,9.1,83.82,3,20,0
+192,Génie Civil,M1,12.09,83.98,5,20,1
+193,SDIA,L3,11.23,97.3,2,22,0
+194,Génie Mécanique,M2,4.79,64.79,4,20,0
+195,Génie Mécanique,L1,13.27,50.06,3,21,0
+196,Génie Industriel,M2,12.43,63.6,2,22,0
+197,Télécommunications,L1,16.44,60.89,0,21,1
+198,Génie Electrique,L2,13.83,83.09,5,23,1
+199,Génie Electrique,L1,18.87,81.69,1,25,1
+200,Génie Civil,M1,12.32,79.67,2,26,0
+201,Génie Industriel,L3,11.68,50.81,2,23,0
+202,Génie Informatique,L2,11.45,86.44,0,23,0
+203,Génie Civil,L1,10.68,66.18,4,20,0
+204,Génie Industriel,M2,5.38,83.25,5,17,0
+205,Télécommunications,L2,11.34,77.83,5,24,0
+206,Télécommunications,L2,5.8,67.14,1,20,0
+207,Télécommunications,L1,13.36,56.73,2,17,0
+208,Télécommunications,L2,8.28,54.72,3,21,0
+209,Télécommunications,M2,9.32,91.58,2,24,0
+210,Génie Industriel,L2,9.99,95.92,1,20,0
+211,Génie Industriel,M2,11.39,82.49,2,24,0
+212,Génie Mécanique,L1,12.02,55.17,0,24,0
+213,Génie Electrique,L3,15.25,70.1,2,19,1
+214,SDIA,L2,10.27,86.45,2,25,0
+215,Télécommunications,L3,13.44,88.99,3,19,1
+216,Génie Informatique,M2,20.0,55.91,0,17,1
+217,SDIA,L2,13.13,50.0,0,18,0
+218,Génie Industriel,M1,11.46,85.61,2,22,0
+219,Génie Informatique,L3,9.66,67.83,5,26,0
+220,Génie Informatique,L2,11.42,62.72,3,18,0
+221,Génie Informatique,L3,9.34,50.64,2,22,0
+222,Génie Mécanique,L2,12.81,77.01,2,17,1
+223,Génie Industriel,L1,12.31,92.56,1,27,1
+224,Génie Informatique,L3,5.51,97.88,1,17,0
+225,Télécommunications,M1,11.94,78.29,5,21,1
+226,Génie Civil,M1,15.23,75.72,3,26,1
+227,Génie Informatique,M2,10.8,54.25,4,27,0
+228,Génie Mécanique,L2,10.04,77.44,1,25,0
+229,SDIA,L3,7.87,69.0,4,24,0
+230,Génie Industriel,M2,6.43,80.36,0,19,0
+231,Génie Mécanique,L3,14.49,69.44,1,19,1
+232,Génie Informatique,L2,11.46,62.01,1,17,0
+233,Génie Industriel,M1,14.32,54.75,3,19,1
+234,Génie Civil,L1,16.59,65.75,5,27,1
+235,Génie Informatique,M1,14.76,54.83,4,17,1
+236,Génie Mécanique,M2,10.37,58.84,1,24,0
+237,Génie Electrique,L1,12.43,99.37,1,17,1
+238,Télécommunications,M2,10.16,72.21,3,21,0
+239,SDIA,L2,9.88,76.59,3,25,0
+240,Génie Mécanique,L1,13.03,93.68,5,23,1
+241,Génie Industriel,M2,9.5,99.78,4,20,0
+242,Génie Informatique,L2,5.37,79.14,0,27,0
+243,Télécommunications,M1,9.34,90.62,5,25,0
+244,Génie Informatique,L2,11.08,66.35,0,25,0
+245,Génie Industriel,L3,16.56,65.29,2,18,1
+246,Génie Informatique,L2,10.53,70.14,1,26,0
+247,Génie Electrique,L2,13.54,83.63,4,26,1
+248,Télécommunications,L3,11.5,84.11,5,27,0
+249,Télécommunications,M2,15.68,65.76,1,22,1
+250,Génie Industriel,M2,15.47,56.66,4,20,1
+251,SDIA,L2,15.53,81.62,4,24,1
+252,Génie Electrique,L3,6.8,56.42,4,27,0
+253,Génie Mécanique,L3,12.62,78.92,1,23,1
+254,Génie Informatique,M1,14.28,84.67,5,23,1
+255,Génie Civil,M2,13.14,85.03,3,27,1
+256,Génie Informatique,L1,13.91,87.67,1,26,1
+257,Génie Informatique,M2,12.18,93.64,4,25,1
+258,Génie Mécanique,M2,9.77,75.0,5,21,0
+259,Génie Informatique,M1,6.91,86.51,2,22,0
+260,Génie Electrique,L1,10.06,80.96,0,17,0
+261,Génie Electrique,M1,20.0,59.33,4,22,1
+262,Télécommunications,L1,10.54,51.28,2,18,0
+263,Génie Industriel,L2,6.12,64.23,3,22,0
+264,SDIA,L1,14.2,72.15,4,25,1
+265,Génie Civil,M1,14.57,80.86,2,24,1
+266,Génie Informatique,M2,15.86,92.5,4,25,1
+267,Génie Informatique,L1,13.41,59.81,1,26,0
+268,Génie Mécanique,L1,14.54,56.28,5,24,1
+269,Génie Industriel,L3,17.52,98.17,2,19,1
+270,Génie Electrique,M2,9.76,55.4,5,24,0
+271,Génie Civil,L2,9.17,73.92,1,22,0
+272,Télécommunications,M1,8.72,79.28,1,22,0
+273,Génie Electrique,L2,11.2,77.07,5,22,0
+274,Génie Industriel,M2,16.3,54.3,2,19,1
+275,SDIA,L1,13.58,52.85,5,26,1
+276,Télécommunications,L1,13.47,55.27,5,17,1
+277,SDIA,M2,6.54,79.28,0,20,0
+278,Génie Mécanique,L1,9.92,77.22,2,26,0
+279,Génie Mécanique,L1,6.49,61.69,0,22,0
+280,Génie Informatique,L1,15.51,81.89,4,27,1
+281,SDIA,M1,16.76,91.0,5,26,1
+282,Génie Industriel,M1,14.34,52.08,4,18,1
+283,Génie Civil,L3,9.04,74.91,2,23,0
+284,Télécommunications,L2,16.45,84.47,5,23,1
+285,Génie Electrique,M2,11.24,62.62,4,27,0
+286,Génie Industriel,M2,8.36,65.39,3,20,0
+287,Génie Industriel,M2,9.11,80.68,1,20,0
+288,Génie Mécanique,L3,10.71,94.9,5,17,0
+289,SDIA,M1,12.15,90.5,1,18,1
+290,Génie Informatique,L3,11.52,79.16,0,25,0
+291,Génie Informatique,M2,7.76,86.51,4,26,0
+292,Télécommunications,L2,15.64,68.24,0,24,1
+293,Génie Mécanique,L1,11.55,82.05,5,24,0
+294,Génie Industriel,M1,9.86,73.31,1,25,0
+295,Génie Civil,M1,15.33,59.5,1,23,1
+296,Génie Mécanique,L3,8.45,85.09,4,25,0
+297,Télécommunications,M1,7.11,77.82,5,26,0
+298,Télécommunications,M2,15.82,67.93,3,18,1
+299,Génie Mécanique,M2,17.67,95.57,3,22,1
+300,Télécommunications,L3,10.61,51.05,4,19,0
+301,Génie Mécanique,M2,11.86,65.79,5,27,0
+302,Génie Electrique,L2,8.56,52.84,4,22,0
+303,Génie Mécanique,L3,12.02,88.33,5,19,1
+304,SDIA,L2,10.57,85.11,0,24,0
+305,Génie Mécanique,L1,11.69,66.57,4,27,0
+306,Télécommunications,L2,13.23,83.78,5,20,1
+307,SDIA,L1,8.71,69.8,3,26,0
+308,Télécommunications,L1,10.91,87.81,5,22,0
+309,Génie Informatique,L2,6.59,72.71,5,25,0
+310,Génie Informatique,L3,10.94,70.61,4,18,0
+311,SDIA,M2,11.72,96.74,0,18,0
+312,Génie Electrique,M2,12.69,62.54,0,23,0
+313,Génie Informatique,L1,12.72,56.02,0,18,0
+314,Génie Mécanique,L1,14.71,79.23,0,18,1
+315,Télécommunications,L3,7.38,98.47,2,20,0
+316,Génie Informatique,M1,7.54,68.89,4,25,0
+317,Génie Informatique,L2,13.59,53.1,1,24,0
+318,Génie Electrique,L1,5.88,66.97,4,18,0
+319,SDIA,M2,12.55,75.3,2,24,0
+320,SDIA,L3,8.46,58.1,0,20,0
+321,Génie Industriel,L2,16.72,82.91,2,18,1
+322,Génie Electrique,L3,12.75,99.89,3,27,1
+323,Génie Mécanique,L2,11.34,72.59,3,26,0
+324,SDIA,L2,15.68,67.74,4,23,1
+325,Télécommunications,L1,8.81,70.04,4,22,0
+326,Génie Electrique,L3,9.38,55.76,1,26,0
+327,Génie Informatique,L3,8.22,94.16,1,21,0
+328,Télécommunications,M2,9.4,70.74,3,27,0
+329,Télécommunications,M2,12.18,69.36,0,17,0
+330,Génie Informatique,L1,13.48,82.98,2,18,1
+331,Génie Electrique,L1,14.88,72.1,1,24,1
+332,Génie Informatique,M1,6.53,82.41,5,17,0
+333,Génie Industriel,M2,11.48,53.07,1,19,0
+334,Télécommunications,L2,8.68,90.69,0,18,0
+335,Génie Civil,L3,11.38,97.03,0,21,0
+336,Génie Civil,L1,19.0,82.44,4,20,1
+337,Génie Mécanique,L3,12.88,97.73,2,23,1
+338,SDIA,L3,14.7,57.57,0,21,1
+339,Génie Informatique,M1,17.88,73.87,1,24,1
+340,Génie Informatique,M2,15.38,80.09,1,20,1
+341,Génie Mécanique,L1,10.66,79.09,3,22,0
+342,Génie Mécanique,L3,8.17,70.07,0,20,0
+343,Génie Mécanique,L1,11.91,66.9,5,18,0
+344,Télécommunications,L2,10.3,56.34,4,17,0
+345,Génie Industriel,M1,7.43,69.59,2,17,0
+346,Génie Informatique,L2,12.72,58.13,5,24,0
+347,Télécommunications,L1,12.8,86.72,4,20,1
+348,Génie Mécanique,L1,17.31,60.44,1,21,1
+349,Génie Informatique,M2,10.91,52.93,5,27,0
+350,Télécommunications,L3,12.84,77.62,4,24,1
+351,Génie Industriel,L3,10.0,79.76,1,23,0
+352,Télécommunications,L2,14.62,93.6,1,24,1
+353,Génie Industriel,M1,11.63,78.85,1,24,0
+354,Génie Mécanique,L3,8.48,67.27,1,22,0
+355,Génie Industriel,M2,11.96,90.15,1,26,0
+356,Génie Informatique,L2,13.17,77.01,3,18,1
+357,Génie Mécanique,L2,12.77,53.96,5,22,0
+358,Génie Informatique,M2,15.14,78.29,4,17,1
+359,Génie Civil,M1,7.66,95.4,3,17,0
+360,Génie Electrique,M2,9.47,69.82,3,27,0
+361,Génie Industriel,M1,13.92,64.82,0,19,1
+362,Génie Electrique,M2,9.82,57.17,0,19,0
+363,Génie Electrique,M2,12.72,57.57,0,27,0
+364,Génie Industriel,L1,4.74,71.64,2,21,0
+365,Génie Mécanique,L2,20.0,79.78,0,17,1
+366,Génie Civil,M2,11.19,54.03,4,26,0
+367,Génie Informatique,M2,15.58,96.98,3,22,1
+368,Télécommunications,L3,10.99,87.76,4,23,0
+369,Génie Informatique,L2,13.24,79.33,5,26,1
+370,Télécommunications,L3,16.48,91.42,0,27,1
+371,Génie Informatique,L2,15.5,54.01,2,19,1
+372,Génie Industriel,L3,11.39,73.84,5,20,0
+373,Génie Civil,M2,11.59,81.5,2,26,0
+374,Télécommunications,M2,15.01,91.43,5,27,1
+375,SDIA,L1,19.0,89.17,3,26,1
+376,Génie Mécanique,L3,12.58,63.85,4,26,0
+377,Génie Informatique,M1,17.87,97.04,1,26,1
+378,Génie Informatique,L1,11.28,56.22,4,26,0
+379,Télécommunications,L3,14.86,93.76,0,19,1
+380,Génie Mécanique,L3,15.3,98.55,1,17,1
+381,Génie Mécanique,L1,10.77,58.86,2,24,0
+382,Génie Industriel,M2,9.76,86.1,3,26,0
+383,SDIA,L3,15.44,52.01,3,26,1
+384,Génie Industriel,M2,10.41,70.27,2,18,0
+385,Génie Industriel,L1,9.32,75.81,0,17,0
+386,Génie Industriel,M2,9.95,79.03,2,24,0
+387,Génie Industriel,L2,10.39,96.8,5,23,0
+388,Génie Industriel,M1,14.57,83.61,0,23,1
+389,Génie Civil,L3,13.55,74.06,1,20,1
+390,Génie Mécanique,M1,14.15,90.48,2,27,1
+391,Génie Industriel,M2,13.26,97.53,0,25,1
+392,Génie Mécanique,L3,10.22,51.1,1,22,0
+393,Génie Mécanique,M2,14.09,99.13,2,18,1
+394,Génie Electrique,L2,15.55,54.31,3,17,1
+395,Génie Civil,L1,13.75,90.72,2,17,1
+396,Génie Industriel,L3,13.35,64.02,4,25,1
+397,Génie Informatique,L2,9.7,56.61,2,20,0
+398,Télécommunications,L2,12.64,71.99,4,21,1
+399,SDIA,L3,9.54,82.2,1,19,0
+400,Génie Informatique,M2,11.93,69.05,2,20,0
+401,Génie Civil,L2,7.08,52.73,1,24,0
+402,Télécommunications,M1,7.1,79.97,1,20,0
+403,Génie Civil,L2,11.43,95.12,0,25,0
+404,Génie Mécanique,M2,10.35,69.16,1,25,0
+405,Télécommunications,M2,12.32,60.82,1,22,0
+406,Génie Mécanique,M1,11.6,72.13,2,18,0
+407,Génie Informatique,L2,12.09,52.42,2,26,0
+408,Génie Informatique,M2,13.83,91.02,3,27,1
+409,Télécommunications,L3,10.61,91.32,0,23,0
+410,Télécommunications,L1,11.34,79.4,1,25,0
+411,Génie Industriel,L1,16.37,67.66,0,22,1
+412,Génie Civil,L1,12.01,89.99,4,19,1
+413,Génie Industriel,L2,11.46,77.73,1,23,0
+414,Génie Civil,M1,12.25,91.3,0,21,1
+415,Génie Industriel,M2,11.52,81.57,3,17,0
+416,Génie Mécanique,L3,9.87,89.22,3,19,0
+417,Télécommunications,L3,9.01,79.93,1,21,0
+418,Génie Informatique,L2,9.71,70.71,4,23,0
+419,Génie Civil,L1,14.62,97.9,3,19,1
+420,Génie Civil,L2,10.11,77.06,3,22,0
+421,Génie Informatique,M1,11.54,80.25,4,21,0
+422,Génie Industriel,M1,14.1,61.02,0,17,1
+423,Génie Civil,M2,11.16,81.28,3,26,0
+424,SDIA,M2,13.9,78.58,2,22,1
+425,Génie Mécanique,M1,7.38,59.24,5,24,0
+426,Télécommunications,M1,11.6,52.98,5,17,0
+427,Génie Informatique,M1,12.24,80.22,3,18,1
+428,Télécommunications,L2,12.07,88.18,0,20,0
+429,SDIA,M1,7.04,76.17,0,18,0
+430,Génie Civil,L3,15.61,61.34,1,27,1
+431,Génie Civil,L1,9.44,83.33,2,25,0
+432,SDIA,M1,13.01,54.01,0,26,0
+433,Génie Informatique,L1,12.02,72.09,4,24,0
+434,Génie Mécanique,L2,15.01,58.17,2,24,1
+435,Génie Electrique,L1,18.56,59.22,5,20,1
+436,Génie Informatique,L2,8.13,60.11,2,21,0
+437,Génie Electrique,L3,10.05,69.34,4,20,0
+438,SDIA,L2,12.57,52.56,3,25,0
+439,Génie Industriel,L2,8.68,69.89,4,18,0
+440,Génie Electrique,M2,14.35,75.59,4,27,1
+441,Génie Mécanique,M1,14.53,74.16,3,24,1
+442,Génie Industriel,M1,13.68,69.14,3,18,1
+443,Génie Electrique,L3,12.71,91.96,3,17,1
+444,SDIA,L3,16.11,57.27,3,26,1
+445,Génie Industriel,M1,8.53,75.28,3,19,0
+446,SDIA,M2,12.2,53.1,4,25,0
+447,Génie Electrique,M1,9.78,53.56,1,19,0
+448,SDIA,M2,14.67,78.69,1,25,1
+449,Génie Mécanique,L3,6.5,78.3,0,23,0
+450,Génie Electrique,L1,11.92,93.9,1,26,1
+451,Génie Electrique,L3,13.01,77.89,5,17,1
+452,Génie Electrique,L3,9.16,97.99,1,26,0
+453,Génie Informatique,L2,10.12,52.43,4,21,0
+454,Génie Informatique,L2,12.05,54.9,3,25,0
+455,Génie Informatique,L2,14.87,52.2,3,19,1
+456,Génie Mécanique,L2,8.9,59.26,4,25,0
+457,Génie Industriel,M2,9.42,77.06,5,21,0
+458,SDIA,M1,15.38,82.28,1,25,1
+459,Génie Civil,L1,11.18,52.28,4,26,0
+460,Génie Electrique,L3,9.67,97.3,0,22,0
+461,SDIA,M2,14.19,92.11,3,25,1
+462,Génie Electrique,L1,10.54,64.83,2,23,0
+463,Génie Mécanique,M2,15.08,53.86,0,23,1
+464,Génie Electrique,M2,10.01,58.49,5,24,0
+465,Génie Informatique,L3,11.52,56.35,0,23,0
+466,Génie Civil,M1,14.83,56.16,4,25,1
+467,Télécommunications,L2,11.32,75.93,1,27,0
+468,Génie Electrique,M1,14.27,62.29,3,25,1
+469,SDIA,L3,11.8,67.91,5,22,0
+470,Génie Informatique,L3,17.95,99.48,5,23,1
+471,Télécommunications,L3,16.71,84.22,2,18,1
+472,Génie Civil,L1,8.02,97.45,0,25,0
+473,Télécommunications,M1,13.57,57.13,2,17,1
+474,Génie Informatique,M1,9.55,69.11,1,17,0
+475,Génie Industriel,M2,12.57,77.74,1,19,0
+476,Génie Industriel,M2,12.21,53.84,2,22,0
+477,Télécommunications,M2,8.83,50.21,3,21,0
+478,Génie Mécanique,L3,15.18,83.52,1,18,1
+479,SDIA,M1,12.61,82.09,2,25,1
+480,SDIA,L3,11.15,70.54,0,26,0
+481,Télécommunications,L1,10.69,74.48,2,20,0
+482,Génie Electrique,M2,12.42,70.77,2,20,0
+483,Génie Electrique,L3,13.22,51.2,4,21,0
+484,SDIA,L3,11.63,66.77,1,24,0
+485,SDIA,L1,3.5,58.85,3,26,0
+486,Génie Industriel,L2,12.05,54.92,3,20,0
+487,Génie Mécanique,M1,7.68,97.84,4,21,0
+488,Génie Informatique,L2,11.37,79.97,5,20,0
+489,Génie Electrique,M2,7.79,86.43,3,22,0
+490,SDIA,L3,7.75,65.77,2,19,0
+491,Génie Industriel,L1,15.71,69.66,4,24,1
+492,Génie Civil,L1,11.04,61.85,0,22,0
+493,Génie Industriel,M1,10.81,54.85,1,26,0
+494,Génie Electrique,L2,13.45,58.95,1,21,0
+495,Génie Electrique,M1,10.89,89.88,1,18,0
+496,Génie Industriel,L3,18.31,83.88,2,26,1
+497,Génie Informatique,M1,11.18,77.35,0,26,0
+498,Télécommunications,L1,13.1,73.75,4,23,1
+499,Génie Electrique,L1,14.91,96.12,4,18,1
+500,Génie Industriel,M2,16.81,53.64,1,17,1
+501,SDIA,M2,9.77,64.03,0,23,0
+502,Génie Industriel,L3,10.75,67.5,0,21,0
+503,Génie Mécanique,L2,15.82,89.12,0,17,1
+504,Télécommunications,M1,14.43,99.63,3,20,1
+505,Génie Civil,L3,15.23,62.03,3,20,1
+506,Génie Informatique,M2,7.89,93.72,1,26,0
+507,Génie Civil,M1,16.64,91.53,0,23,1
+508,Télécommunications,M2,9.72,61.23,5,25,0
+509,Télécommunications,M1,12.58,69.97,0,18,0
+510,Télécommunications,L2,11.56,70.48,4,17,0
+511,Génie Civil,L3,9.36,98.91,4,18,0
+512,SDIA,M1,7.76,59.04,1,23,0
+513,Télécommunications,L1,6.77,89.96,5,26,0
+514,Génie Industriel,L1,12.36,66.71,0,22,0
+515,Génie Civil,M1,7.42,86.54,5,20,0
+516,Télécommunications,M1,8.6,71.0,1,17,0
+517,Génie Industriel,M1,11.35,78.92,4,17,0
+518,SDIA,L1,4.08,91.63,4,21,0
+519,Génie Mécanique,L1,14.34,90.21,3,17,1
+520,SDIA,M1,4.77,93.32,1,23,0
+521,Télécommunications,M2,11.77,52.98,1,27,0
+522,Génie Civil,M2,12.05,84.6,0,17,0
+523,Génie Electrique,L2,13.61,57.0,0,17,0
+524,Télécommunications,L3,11.87,70.79,3,18,0
+525,Génie Electrique,M2,18.05,77.43,2,27,1
+526,Génie Industriel,L1,12.65,70.14,5,26,1
+527,Génie Mécanique,M2,15.16,75.98,2,19,1
+528,Génie Informatique,L2,9.83,99.83,2,27,0
+529,SDIA,L2,12.36,56.76,1,17,0
+530,Génie Mécanique,L3,16.64,83.77,5,25,1
+531,Télécommunications,M2,11.29,69.8,1,26,0
+532,Génie Electrique,L1,12.58,56.65,5,24,0
+533,SDIA,L1,14.94,57.94,4,21,1
+534,Génie Electrique,M1,9.77,97.46,1,27,0
+535,Génie Civil,L1,5.52,93.98,1,18,0
+536,Génie Electrique,L3,12.77,95.35,1,21,1
+537,Génie Civil,L3,14.97,99.58,3,22,1
+538,Génie Industriel,L1,7.95,60.42,1,17,0
+539,SDIA,L1,14.01,67.77,0,27,1
+540,SDIA,M1,14.03,83.46,0,20,1
+541,Génie Informatique,L1,5.18,74.19,5,25,0
+542,Télécommunications,M1,9.19,70.92,4,18,0
+543,Génie Civil,M1,10.81,67.89,3,21,0
+544,Génie Informatique,L1,11.46,79.69,5,17,0
+545,Génie Electrique,L2,9.77,78.78,0,20,0
+546,Génie Electrique,L2,9.61,58.07,3,20,0
+547,Génie Informatique,M1,17.01,73.59,3,22,1
+548,SDIA,L1,11.68,77.67,4,26,0
+549,Génie Electrique,L2,9.91,78.51,3,25,0
+550,Génie Industriel,L1,11.88,60.51,1,19,0
+551,Génie Industriel,L1,13.61,87.11,3,25,1
+552,Génie Informatique,L1,12.15,51.26,4,22,0
+553,Génie Civil,M2,11.38,67.74,5,23,0
+554,Génie Civil,L1,10.05,89.01,4,26,0
+555,Génie Informatique,M2,10.01,78.19,4,18,0
+556,Génie Civil,M1,10.21,63.06,0,27,0
+557,SDIA,L2,13.02,84.75,1,26,1
+558,SDIA,L2,9.02,78.37,0,22,0
+559,Génie Civil,L2,13.18,89.81,5,22,1
+560,Génie Industriel,L2,16.24,86.75,2,18,1
+561,Génie Civil,L2,12.98,80.51,5,18,1
+562,SDIA,L2,10.89,74.41,1,18,0
+563,Génie Mécanique,L2,8.11,56.66,3,26,0
+564,Télécommunications,M1,16.73,63.07,4,17,1
+565,Génie Electrique,L1,8.49,70.95,2,21,0
+566,Génie Mécanique,L3,14.55,79.96,1,24,1
+567,Génie Civil,M2,13.92,75.69,0,18,1
+568,Génie Industriel,L3,11.29,64.41,4,21,0
+569,Génie Informatique,L3,11.21,50.32,5,24,0
+570,Génie Civil,L1,6.49,74.81,0,26,0
+571,Génie Industriel,L1,12.99,64.28,1,21,0
+572,Télécommunications,L1,13.86,86.73,1,18,1
+573,Génie Civil,L2,8.73,51.2,5,19,0
+574,SDIA,M1,11.53,79.24,2,22,0
+575,Génie Informatique,L2,12.11,97.07,5,27,1
+576,Génie Industriel,M1,13.75,58.72,3,27,1
+577,Génie Industriel,M1,12.01,73.58,0,21,0
+578,Génie Industriel,L3,7.12,54.57,2,27,0
+579,Télécommunications,L3,10.41,81.28,4,20,0
+580,Génie Civil,M1,12.67,77.53,3,20,1
+581,Télécommunications,M1,14.52,70.37,2,21,1
+582,Génie Electrique,L2,10.15,76.07,0,18,0
+583,Génie Electrique,L2,18.56,94.83,1,25,1
+584,Génie Civil,L3,6.32,59.81,4,18,0
+585,SDIA,L1,10.31,51.13,5,26,0
+586,Télécommunications,M1,11.75,93.08,0,18,0
+587,Génie Informatique,L2,11.4,78.86,3,26,0
+588,Génie Industriel,L3,8.3,94.53,3,25,0
+589,Génie Industriel,L2,13.34,79.85,1,19,1
+590,Génie Civil,M1,13.11,90.51,1,26,1
+591,SDIA,M1,12.14,71.48,4,23,0
+592,Génie Electrique,M2,13.0,87.49,5,20,1
+593,Génie Electrique,L1,10.73,95.65,4,22,0
+594,Génie Industriel,M2,7.15,78.61,1,20,0
+595,Génie Civil,L3,9.85,59.04,1,26,0
+596,Télécommunications,L2,12.47,63.44,3,23,0
+597,Génie Electrique,L3,12.49,59.93,1,17,0
+598,Télécommunications,M1,12.12,62.34,2,19,0
+599,SDIA,M2,13.65,65.32,0,19,1
+600,Génie Electrique,M2,10.26,77.76,1,17,0
+601,Génie Electrique,M2,12.08,79.4,4,22,1
+602,Génie Mécanique,L3,13.72,71.32,5,27,1
+603,Génie Electrique,M1,11.75,80.77,5,25,0
+604,Génie Informatique,L2,8.27,54.08,5,24,0
+605,Génie Civil,L2,9.12,54.39,2,27,0
+606,Génie Civil,L3,14.49,58.59,4,23,1
+607,Télécommunications,M2,16.18,75.9,2,26,1
+608,SDIA,L1,15.53,60.7,1,24,1
+609,Génie Electrique,L3,12.7,64.16,0,22,0
+610,Génie Informatique,L3,8.39,70.02,5,25,0
+611,Télécommunications,M1,11.98,90.59,4,19,1
+612,Génie Mécanique,L2,16.69,50.69,5,26,1
+613,Télécommunications,L3,13.86,82.47,2,26,1
+614,Télécommunications,L3,11.38,83.44,3,25,0
+615,Génie Electrique,M2,13.89,89.93,1,20,1
+616,Génie Mécanique,M2,8.19,96.64,0,23,0
+617,Télécommunications,L1,9.91,51.01,1,25,0
+618,Génie Informatique,M1,8.75,57.69,3,18,0
+619,Génie Informatique,L1,13.41,94.31,0,18,1
+620,Génie Civil,M2,14.14,72.93,3,25,1
+621,Génie Mécanique,L2,11.54,78.23,1,19,0
+622,Génie Mécanique,M2,9.38,83.15,2,25,0
+623,Génie Civil,M1,11.94,83.95,1,21,0
+624,Télécommunications,M2,10.54,96.59,1,22,0
+625,Génie Mécanique,M1,9.61,99.85,1,18,0
+626,Génie Informatique,M1,13.02,86.01,4,24,1
+627,Génie Informatique,M1,9.73,64.36,3,27,0
+628,Génie Electrique,M1,7.3,93.99,3,25,0
+629,Génie Mécanique,M1,7.97,52.46,5,18,0
+630,Télécommunications,L2,7.19,61.55,3,22,0
+631,Génie Civil,L1,12.74,94.87,5,22,1
+632,Génie Civil,L3,12.45,62.81,4,24,0
+633,Télécommunications,L1,12.3,61.03,2,26,0
+634,SDIA,M1,13.76,56.91,5,21,1
+635,Génie Industriel,L2,15.58,92.96,1,25,1
+636,Génie Electrique,M2,10.22,75.0,2,17,0
+637,Génie Civil,L2,13.22,83.74,4,25,1
+638,Génie Mécanique,M1,7.26,61.95,3,26,0
+639,Génie Electrique,L2,16.14,87.9,5,23,1
+640,Génie Mécanique,L2,8.27,88.0,1,20,0
+641,SDIA,M1,9.87,65.63,0,19,0
+642,Génie Informatique,L2,10.21,70.53,0,26,0
+643,Génie Electrique,L3,7.42,60.48,2,27,0
+644,Génie Civil,L3,12.1,98.83,3,22,1
+645,Génie Electrique,L2,12.64,82.28,0,17,1
+646,Génie Electrique,M2,11.43,96.73,2,19,0
+647,Génie Electrique,M1,7.38,65.17,4,18,0
+648,Génie Industriel,L3,17.95,89.09,2,27,1
+649,Génie Electrique,M2,13.65,88.29,2,25,1
+650,Génie Mécanique,L2,19.9,84.58,2,19,1
+651,Génie Informatique,M2,9.58,98.28,1,18,0
+652,SDIA,L1,14.87,69.68,2,20,1
+653,Télécommunications,L3,14.34,56.54,5,18,1
+654,Génie Electrique,L2,11.13,83.59,2,17,0
+655,Génie Civil,M1,16.23,86.47,1,22,1
+656,Génie Electrique,L2,10.78,78.75,1,26,0
+657,Génie Civil,M1,10.92,60.34,4,24,0
+658,Génie Mécanique,L2,1.59,75.22,3,26,0
+659,Génie Civil,M2,13.23,65.61,0,26,0
+660,Télécommunications,M2,8.02,71.37,0,18,0
+661,Génie Informatique,M2,10.35,82.26,2,25,0
+662,Génie Civil,L1,8.92,87.26,4,19,0
+663,Génie Civil,M1,10.9,61.61,2,24,0
+664,Génie Informatique,M2,13.33,70.27,0,24,1
+665,Télécommunications,L1,12.03,63.46,1,19,0
+666,Génie Electrique,M1,14.13,59.93,3,19,1
+667,Génie Civil,L2,15.8,89.17,4,22,1
+668,Génie Informatique,L1,10.89,95.46,1,17,0
+669,Génie Mécanique,L3,10.56,68.51,3,20,0
+670,Génie Informatique,L1,14.87,87.56,4,17,1
+671,Génie Mécanique,L1,15.11,94.85,4,19,1
+672,Télécommunications,M1,14.22,92.31,0,25,1
+673,Génie Electrique,L2,9.14,59.14,1,21,0
+674,Génie Informatique,L3,13.27,97.81,4,21,1
+675,SDIA,M2,12.33,68.83,5,27,0
+676,SDIA,M2,15.16,66.96,4,20,1
+677,Génie Industriel,L1,10.28,53.12,3,19,0
+678,Génie Civil,M1,7.0,74.31,0,21,0
+679,Télécommunications,M1,14.07,55.45,2,27,1
+680,Génie Informatique,M2,4.32,62.43,0,20,0
+681,SDIA,L3,9.81,65.85,2,24,0
+682,Génie Civil,L2,8.93,90.44,1,20,0
+683,SDIA,L3,8.91,93.77,1,27,0
+684,Génie Informatique,L2,9.75,65.12,4,24,0
+685,Génie Mécanique,M2,15.65,92.93,5,22,1
+686,Génie Informatique,L2,14.46,92.86,1,27,1
+687,Génie Industriel,M1,11.24,88.23,4,21,0
+688,Génie Informatique,L1,15.4,57.33,0,20,1
+689,Génie Informatique,L1,8.81,84.52,1,20,0
+690,Génie Industriel,M2,8.41,97.25,0,20,0
+691,Télécommunications,M1,14.59,84.13,0,27,1
+692,Génie Informatique,L3,13.74,66.58,5,25,1
+693,Génie Industriel,M1,10.62,75.03,1,20,0
+694,Génie Civil,L1,8.59,82.29,0,25,0
+695,Génie Mécanique,L1,16.38,75.53,5,26,1
+696,Génie Mécanique,M1,6.84,56.0,5,22,0
+697,Génie Informatique,M1,10.2,65.6,1,26,0
+698,Télécommunications,L1,12.69,90.12,5,23,1
+699,Télécommunications,L3,17.41,93.07,1,26,1
+700,Génie Civil,M2,13.15,56.87,1,19,0
+701,Génie Informatique,M2,13.44,97.62,2,24,1
+702,Génie Mécanique,M1,10.29,66.44,0,19,0
+703,Télécommunications,M2,13.71,83.12,3,17,1
+704,Génie Informatique,L1,12.32,87.59,1,26,1
+705,SDIA,L1,7.23,90.6,0,21,0
+706,Télécommunications,M1,14.38,97.29,5,18,1
+707,Génie Industriel,M1,14.91,65.65,4,26,1
+708,SDIA,M1,14.41,92.93,1,22,1
+709,Télécommunications,L3,12.1,56.58,5,26,0
+710,Génie Mécanique,M2,9.13,85.25,5,25,0
+711,Génie Electrique,M1,5.07,87.1,5,17,0
+712,SDIA,L2,12.47,83.89,5,20,1
+713,Génie Civil,L2,15.25,62.62,5,17,1
+714,Génie Civil,L1,14.99,93.65,1,17,1
+715,Génie Mécanique,M2,14.45,58.44,3,24,1
+716,Télécommunications,M1,11.78,52.68,2,27,0
+717,Génie Informatique,L2,15.26,85.87,5,18,1
+718,Télécommunications,M2,14.77,73.77,5,17,1
+719,Génie Mécanique,L1,10.73,92.45,2,27,0
+720,Génie Civil,L3,14.03,69.17,1,24,1
+721,Télécommunications,M2,10.39,58.41,0,20,0
+722,Génie Civil,M2,13.62,91.82,4,19,1
+723,SDIA,L3,8.1,77.45,4,20,0
+724,Génie Informatique,M2,8.33,59.46,0,27,0
+725,SDIA,L1,15.17,86.02,1,21,1
+726,Génie Civil,L1,14.81,75.56,4,17,1
+727,Génie Civil,L3,13.9,80.22,2,27,1
+728,Génie Electrique,M1,12.26,73.04,0,17,0
+729,Génie Electrique,L2,4.83,91.44,3,19,0
+730,SDIA,M1,11.78,91.48,1,22,0
+731,Génie Industriel,M2,13.36,85.47,0,17,1
+732,SDIA,L2,10.4,55.27,4,27,0
+733,Génie Electrique,L3,9.86,91.94,1,18,0
+734,Génie Civil,L3,16.33,83.55,2,23,1
+735,Génie Mécanique,L2,11.82,84.85,1,17,0
+736,SDIA,L1,13.36,68.15,1,23,1
+737,Génie Civil,L2,14.32,93.96,2,20,1
+738,Génie Mécanique,M2,9.0,86.27,5,26,0
+739,Génie Mécanique,L1,12.58,55.63,2,22,0
+740,Génie Electrique,L3,15.96,70.39,1,24,1
+741,SDIA,L2,17.46,94.32,2,25,1
+742,Télécommunications,M1,12.12,52.36,5,22,0
+743,Génie Informatique,M1,11.29,98.07,0,27,0
+744,Génie Electrique,M2,12.81,83.96,2,25,1
+745,Génie Electrique,M1,12.73,81.57,2,20,1
+746,Télécommunications,L2,16.16,63.53,1,22,1
+747,Génie Informatique,L2,9.01,62.44,0,24,0
+748,Génie Civil,M1,11.16,97.1,3,25,0
+749,Génie Industriel,L2,8.65,64.91,3,19,0
+750,SDIA,M2,8.96,88.78,4,18,0
+751,Génie Industriel,L1,13.13,69.66,2,22,1
+752,Génie Civil,M2,14.43,56.96,2,20,1
+753,Génie Electrique,M2,10.05,50.54,0,17,0
+754,Génie Informatique,L2,14.32,77.21,5,24,1
+755,Génie Electrique,L1,15.33,98.79,3,25,1
+756,Génie Mécanique,L2,17.8,68.46,4,25,1
+757,Génie Electrique,L3,12.21,67.86,0,18,0
+758,Génie Electrique,L2,10.08,67.2,2,25,0
+759,Génie Civil,L2,8.99,76.03,3,23,0
+760,Génie Civil,L2,8.69,72.03,4,21,0
+761,Génie Civil,L1,15.75,94.0,1,23,1
+762,Génie Industriel,L2,7.45,75.28,3,25,0
+763,Génie Mécanique,L1,15.65,75.39,4,24,1
+764,Génie Civil,M1,9.39,56.92,0,22,0
+765,Génie Informatique,L3,9.94,99.14,1,20,0
+766,Génie Industriel,L1,11.55,62.5,4,17,0
+767,Télécommunications,M1,9.89,53.67,4,22,0
+768,Génie Informatique,L1,14.8,83.16,2,19,1
+769,SDIA,L1,17.44,79.77,5,22,1
+770,SDIA,L3,10.03,70.76,3,22,0
+771,Génie Informatique,M2,10.7,71.11,2,20,0
+772,Génie Civil,M2,11.51,89.25,1,18,0
+773,Télécommunications,L1,13.62,59.79,5,25,1
+774,Télécommunications,L2,11.54,91.01,4,18,1
+775,Génie Industriel,M1,16.16,82.44,2,19,1
+776,Télécommunications,L2,15.44,70.95,5,26,1
+777,SDIA,L2,8.44,72.9,3,17,0
+778,Génie Mécanique,L1,13.56,62.83,1,23,1
+779,Génie Civil,L1,16.56,87.61,0,17,1
+780,Télécommunications,L1,10.52,75.64,2,27,0
+781,Génie Industriel,L1,11.12,66.04,1,25,0
+782,SDIA,M2,10.42,79.8,0,27,0
+783,Génie Mécanique,L1,10.48,99.79,2,27,0
+784,Génie Electrique,M2,6.99,71.76,1,17,0
+785,Génie Electrique,M2,8.02,96.03,1,21,0
+786,Génie Mécanique,L1,12.23,67.25,5,23,0
+787,SDIA,L3,16.54,52.74,2,19,1
+788,Génie Industriel,M1,10.16,60.21,1,25,0
+789,Génie Mécanique,L2,10.07,70.93,4,24,0
+790,Génie Civil,M2,17.1,60.98,2,19,1
+791,Génie Civil,M1,8.68,50.01,1,21,0
+792,Génie Electrique,L3,7.02,95.75,5,23,0
+793,Télécommunications,L2,9.51,92.19,0,20,0
+794,Génie Industriel,L2,10.01,87.11,0,21,0
+795,Génie Electrique,M2,6.76,58.39,4,19,0
+796,Télécommunications,L1,11.62,56.02,2,25,0
+797,Télécommunications,L3,14.85,53.38,5,26,1
+798,Génie Civil,M2,8.14,86.2,1,25,0
+799,SDIA,L3,12.26,96.44,1,23,1
+800,Génie Informatique,L1,13.19,71.53,0,26,1
+801,SDIA,L1,11.75,55.96,5,18,0
+802,Génie Informatique,M2,12.56,75.62,4,23,1
+803,Génie Mécanique,L1,12.59,67.44,0,23,0
+804,Génie Civil,M1,9.56,68.74,0,27,0
+805,Télécommunications,L2,16.5,81.07,4,21,1
+806,Génie Industriel,M2,15.74,85.94,2,25,1
+807,Génie Informatique,L3,15.57,55.53,1,27,1
+808,SDIA,M1,15.04,51.78,2,19,1
+809,Télécommunications,M2,7.28,99.72,5,20,0
+810,Génie Informatique,L1,14.78,61.64,3,17,1
+811,Génie Informatique,L1,13.97,52.69,3,22,1
+812,Génie Informatique,L1,7.39,59.49,3,20,0
+813,Génie Industriel,L1,11.36,51.95,4,17,0
+814,Génie Civil,L3,12.83,69.59,0,18,0
+815,Génie Industriel,M1,16.99,90.12,2,19,1
+816,Génie Electrique,L2,14.17,67.06,1,25,1
+817,Télécommunications,L3,9.41,72.21,3,24,0
+818,Génie Civil,L3,17.09,83.78,2,23,1
+819,Génie Civil,L2,12.13,75.44,3,27,0
+820,Génie Civil,L2,11.23,93.07,3,20,0
+821,SDIA,L1,11.02,93.3,1,17,0
+822,Génie Civil,L3,7.13,50.5,5,24,0
+823,Génie Industriel,M2,11.67,88.9,5,20,1
+824,Génie Civil,L2,13.49,73.04,5,19,1
+825,Génie Mécanique,L2,10.84,99.44,4,25,0
+826,Télécommunications,M1,13.26,74.16,0,26,1
+827,Génie Civil,M2,9.41,99.34,4,20,0
+828,Télécommunications,M2,11.58,87.73,2,20,0
+829,Génie Mécanique,L2,12.95,62.43,4,25,1
+830,Génie Mécanique,L1,12.57,76.92,2,27,1
+831,Télécommunications,M1,7.18,99.61,2,18,0
+832,Génie Informatique,M2,10.68,92.88,0,21,0
+833,Génie Electrique,L2,17.03,54.87,1,20,1
+834,SDIA,M2,10.52,85.32,0,25,0
+835,Génie Informatique,M1,12.05,67.28,5,21,0
+836,Génie Informatique,M1,11.74,50.35,5,25,0
+837,Génie Industriel,L3,16.7,70.17,4,27,1
+838,SDIA,L2,15.87,61.74,2,25,1
+839,SDIA,M1,14.42,90.94,3,18,1
+840,Génie Informatique,L3,9.08,66.87,3,25,0
+841,Génie Civil,L3,13.08,91.38,2,19,1
+842,Génie Industriel,M2,13.7,50.03,0,20,0
+843,Génie Industriel,M2,9.9,65.39,1,17,0
+844,Génie Mécanique,L3,9.39,62.06,0,17,0
+845,SDIA,M2,17.12,61.68,2,17,1
+846,Génie Informatique,M1,11.1,53.41,2,25,0
+847,Génie Mécanique,L1,16.84,59.36,1,27,1
+848,Télécommunications,M1,14.99,77.78,4,24,1
+849,Génie Electrique,L3,13.22,64.57,4,21,1
+850,Génie Industriel,L3,13.36,70.87,1,21,1
+851,Télécommunications,M1,7.8,68.84,4,25,0
+852,Télécommunications,M2,12.62,93.8,3,19,1
+853,Génie Civil,M2,16.25,95.26,4,19,1
+854,Génie Electrique,L3,14.04,74.65,4,23,1
+855,Télécommunications,L2,12.46,66.51,4,25,0
+856,Télécommunications,M2,17.14,55.34,3,22,1
+857,Génie Electrique,M1,11.44,97.67,4,18,1
+858,Génie Electrique,M2,10.14,53.01,5,17,0
+859,Télécommunications,M1,12.46,64.88,3,18,0
+860,Génie Electrique,L3,14.3,64.9,1,17,1
+861,Télécommunications,M2,6.85,66.02,0,26,0
+862,Télécommunications,M1,12.85,58.21,1,26,0
+863,Génie Civil,L3,14.43,89.16,0,25,1
+864,Génie Informatique,L2,11.19,56.12,1,26,0
+865,Télécommunications,M1,15.32,81.75,5,24,1
+866,Génie Mécanique,L2,13.92,56.19,0,23,1
+867,Génie Industriel,L2,18.42,53.53,0,19,1
+868,SDIA,L1,9.75,95.47,2,24,0
+869,Génie Informatique,M2,14.49,59.51,0,18,1
+870,Génie Informatique,M1,8.95,91.06,0,18,0
+871,Génie Informatique,L2,7.15,77.23,2,27,0
+872,Génie Civil,L1,5.89,53.89,4,26,0
+873,Télécommunications,L3,13.61,97.77,4,19,1
+874,Génie Civil,M1,12.55,62.35,2,23,0
+875,Télécommunications,L2,10.56,92.98,3,17,0
+876,Génie Civil,M2,6.68,58.44,0,24,0
+877,Génie Civil,L1,9.93,92.7,0,23,0
+878,Génie Industriel,L2,12.01,50.66,2,20,0
+879,Génie Mécanique,M2,14.38,75.59,2,21,1
+880,Génie Civil,L2,11.95,88.47,3,26,1
+881,Génie Industriel,M1,12.76,96.74,5,17,1
+882,Génie Electrique,M1,10.87,95.46,4,20,0
+883,Génie Mécanique,M1,17.25,90.98,1,17,1
+884,Génie Civil,L1,8.95,94.41,5,17,0
+885,SDIA,M1,9.9,59.96,4,26,0
+886,Génie Informatique,M2,10.52,64.21,0,17,0
+887,Génie Electrique,L2,13.63,64.45,5,23,1
+888,Génie Electrique,L3,8.88,68.85,2,23,0
+889,Génie Industriel,M2,12.41,69.67,3,20,0
+890,Génie Electrique,M2,12.49,77.23,4,18,1
+891,Génie Mécanique,M1,9.92,57.99,3,19,0
+892,Génie Civil,L1,12.99,84.56,4,24,1
+893,Génie Civil,L2,8.98,58.38,5,24,0
+894,SDIA,L1,8.65,65.52,0,27,0
+895,Génie Informatique,L2,12.3,75.17,1,27,0
+896,Génie Industriel,L2,7.02,89.82,3,22,0
+897,Génie Informatique,L1,5.57,86.97,3,26,0
+898,Génie Electrique,M2,13.6,82.28,1,25,1
+899,SDIA,L2,15.15,57.79,3,27,1
+900,Génie Informatique,L1,10.6,77.35,3,25,0
+901,Génie Mécanique,L2,10.0,54.37,4,20,0
+902,Génie Civil,L3,15.02,68.87,4,17,1
+903,Génie Electrique,M2,8.56,70.68,1,17,0
+904,SDIA,M1,7.91,51.99,0,26,0
+905,Génie Informatique,L2,14.12,63.7,5,21,1
+906,Génie Industriel,L3,12.03,97.78,5,18,1
+907,Génie Mécanique,M1,15.19,97.68,3,22,1
+908,Génie Mécanique,M1,5.58,67.62,0,23,0
+909,Génie Informatique,L2,7.8,52.16,1,17,0
+910,Génie Civil,L1,12.04,58.95,1,22,0
+911,Génie Informatique,L2,13.25,69.61,4,24,1
+912,Génie Electrique,L3,14.54,97.39,3,21,1
+913,Génie Informatique,M1,12.52,57.06,2,23,0
+914,Génie Mécanique,L2,12.49,88.18,1,26,1
+915,SDIA,L1,10.83,55.43,3,22,0
+916,Génie Informatique,L2,16.77,99.06,0,20,1
+917,Génie Civil,M2,8.69,69.08,4,23,0
+918,SDIA,L1,13.08,88.76,5,26,1
+919,Génie Industriel,L3,9.04,67.13,0,25,0
+920,Télécommunications,M1,13.6,81.38,1,26,1
+921,Génie Informatique,L2,8.89,59.6,1,26,0
+922,Génie Civil,L1,14.23,57.3,0,23,1
+923,SDIA,M2,12.34,96.9,1,21,1
+924,Génie Civil,L1,17.23,95.88,3,23,1
+925,Génie Industriel,M2,11.16,94.37,1,19,0
+926,Génie Mécanique,L3,13.27,81.27,4,18,1
+927,Génie Civil,M1,9.66,90.41,3,27,0
+928,SDIA,L3,11.14,53.45,2,21,0
+929,Génie Civil,L2,12.32,66.74,1,20,0
+930,Génie Civil,L1,7.42,65.69,1,21,0
+931,Génie Civil,M2,7.75,81.78,4,24,0
+932,Génie Electrique,M2,13.8,67.8,4,20,1
+933,Génie Electrique,L1,11.56,57.43,5,25,0
+934,Génie Mécanique,L1,10.22,79.82,0,23,0
+935,Génie Informatique,L2,9.79,90.72,0,26,0
+936,Génie Civil,L3,9.9,69.11,0,23,0
+937,Génie Industriel,M2,12.34,56.61,4,24,0
+938,Génie Informatique,L2,13.34,59.83,0,22,0
+939,Génie Industriel,L3,5.72,61.87,0,24,0
+940,Génie Informatique,L2,16.24,64.99,2,19,1
+941,Génie Mécanique,M2,16.03,82.14,0,26,1
+942,Génie Civil,L1,5.01,80.05,1,26,0
+943,Génie Civil,L1,15.26,84.8,5,17,1
+944,Télécommunications,L3,15.17,68.13,4,22,1
+945,Génie Industriel,M1,12.0,91.2,3,17,1
+946,Génie Informatique,L3,8.11,60.2,5,25,0
+947,Génie Informatique,M1,15.05,73.45,2,18,1
+948,Génie Electrique,L2,11.28,90.05,4,27,0
+949,Télécommunications,L2,13.65,59.01,4,18,1
+950,SDIA,M2,18.66,55.49,1,23,1
+951,SDIA,M1,12.76,94.18,5,18,1
+952,Génie Electrique,M2,9.25,67.15,5,26,0
+953,Génie Electrique,L1,10.99,84.19,0,24,0
+954,Génie Electrique,M1,9.63,51.27,1,22,0
+955,Génie Industriel,L3,13.3,84.5,0,23,1
+956,Génie Industriel,L1,9.58,65.81,0,23,0
+957,Génie Mécanique,L1,10.58,52.79,4,22,0
+958,Génie Mécanique,L3,8.15,80.49,5,26,0
+959,Génie Electrique,L1,11.6,62.04,0,27,0
+960,Télécommunications,M1,12.53,69.34,2,25,0
+961,Génie Informatique,M2,3.95,54.03,2,25,0
+962,Génie Industriel,L1,12.78,57.36,5,23,0
+963,Télécommunications,M1,11.86,64.9,2,25,0
+964,Génie Civil,L2,9.71,54.49,4,26,0
+965,Génie Industriel,M1,18.09,95.54,1,19,1
+966,Génie Industriel,M2,14.88,50.3,3,19,1
+967,Génie Mécanique,M1,8.71,74.19,0,17,0
+968,Génie Informatique,L3,14.51,56.16,3,21,1
+969,Génie Informatique,M2,15.73,65.38,1,20,1
+970,SDIA,L2,12.4,96.3,1,18,1
+971,SDIA,L3,13.08,58.08,4,25,0
+972,SDIA,M1,13.02,98.29,2,19,1
+973,SDIA,M2,5.74,60.29,2,24,0
+974,Génie Civil,L2,11.44,87.08,1,22,0
+975,Génie Civil,L3,11.28,77.33,4,21,0
+976,Génie Industriel,L2,16.29,94.22,4,17,1
+977,Génie Electrique,M1,13.0,77.7,5,20,1
+978,Génie Mécanique,L2,11.11,76.73,0,19,0
+979,Génie Mécanique,L1,11.73,59.77,2,17,0
+980,SDIA,L3,15.07,58.31,1,21,1
+981,Génie Industriel,L2,11.45,95.82,5,22,1
+982,Télécommunications,M1,9.91,66.39,3,18,0
+983,Génie Electrique,M1,11.17,68.6,2,19,0
+984,Génie Industriel,L2,14.82,87.99,0,27,1
+985,Génie Electrique,M1,13.49,66.94,4,22,1
+986,Génie Electrique,M2,12.13,97.6,1,20,1
+987,Génie Electrique,M2,12.57,86.9,2,25,1
+988,Génie Industriel,M2,10.32,79.87,3,21,0
+989,SDIA,L1,11.42,94.04,0,20,0
+990,Génie Mécanique,L2,10.01,52.48,0,18,0
+991,Génie Mécanique,L1,11.12,62.85,5,22,0
+992,SDIA,M1,16.04,73.25,2,26,1
+993,Génie Electrique,L1,8.77,61.35,3,18,0
+994,Télécommunications,M1,9.93,87.2,0,23,0
+995,Génie Informatique,M1,8.24,95.96,1,19,0
+996,Génie Industriel,L3,7.59,71.19,0,25,0
+997,Génie Informatique,M2,11.44,67.11,3,27,0
+998,SDIA,M1,10.15,98.08,4,21,0
+999,Télécommunications,L3,17.29,72.24,4,24,1
+1000,Génie Industriel,M2,11.15,74.45,5,27,0
+1001,SDIA,M1,15.87,67.58,2,22,1
+1002,Génie Electrique,M1,14.9,95.48,3,26,1
+1003,Génie Mécanique,L1,11.37,78.45,5,24,0
+1004,Génie Informatique,L1,18.33,88.11,0,27,1
+1005,Génie Civil,M2,12.81,90.59,0,19,1
+1006,Génie Civil,M1,16.54,67.09,4,19,1
+1007,Télécommunications,L2,16.19,71.68,5,21,1
+1008,Génie Electrique,L1,13.24,92.42,4,27,1
+1009,Génie Informatique,M2,14.25,68.16,1,26,1
+1010,Génie Electrique,M1,13.87,89.7,4,19,1
+1011,Génie Informatique,M1,8.57,97.05,1,24,0
+1012,Télécommunications,L2,12.17,81.16,0,26,0
+1013,Télécommunications,M2,15.22,87.08,5,24,1
+1014,Génie Civil,M1,16.58,90.25,1,18,1
+1015,Génie Electrique,L1,9.84,92.25,5,20,0
+1016,Génie Industriel,L2,13.59,69.75,5,26,1
+1017,Génie Civil,M2,12.45,52.56,1,17,0
+1018,Génie Electrique,L2,11.65,70.09,2,20,0
+1019,Génie Civil,L1,13.07,83.69,4,27,1
+1020,Génie Industriel,M2,12.65,72.52,1,20,0
+1021,Génie Mécanique,L2,13.62,87.45,0,26,1
+1022,Génie Mécanique,L3,16.33,67.85,5,25,1
+1023,Génie Mécanique,L1,14.35,81.74,3,19,1
+1024,Génie Mécanique,L1,12.93,59.32,1,18,0
+1025,SDIA,L1,17.59,87.47,4,25,1
+1026,Génie Informatique,L3,15.33,77.28,5,25,1
+1027,SDIA,L3,11.72,60.2,2,17,0
+1028,SDIA,M1,8.35,64.6,0,22,0
+1029,SDIA,L2,9.04,87.43,2,26,0
+1030,Génie Mécanique,M1,14.8,74.13,3,24,1
+1031,Génie Industriel,L2,10.11,60.8,1,19,0
+1032,Télécommunications,L3,8.98,98.36,5,27,0
+1033,Télécommunications,L3,9.73,85.76,1,25,0
+1034,Génie Informatique,M1,9.94,97.86,4,18,0
+1035,Génie Mécanique,M2,14.55,71.36,1,22,1
+1036,Génie Mécanique,M1,11.53,73.76,0,17,0
+1037,Génie Mécanique,L2,7.88,94.9,3,23,0
+1038,Génie Civil,M1,12.09,76.25,2,19,0
+1039,Génie Electrique,L1,12.67,85.36,3,23,1
+1040,Génie Civil,L2,10.56,62.61,5,20,0
+1041,Génie Electrique,L2,15.47,72.34,1,25,1
+1042,Génie Mécanique,M2,10.74,56.17,5,21,0
+1043,Génie Mécanique,L3,15.33,60.3,2,19,1
+1044,Génie Civil,L2,13.79,50.05,5,24,1
+1045,Génie Civil,L3,14.78,51.96,4,22,1
+1046,Génie Electrique,M1,8.7,98.86,3,18,0
+1047,Télécommunications,L1,12.29,62.12,2,19,0
+1048,Génie Electrique,M2,11.84,83.17,2,24,0
+1049,Génie Civil,L3,7.73,91.95,2,26,0
+1050,Génie Industriel,L2,15.32,77.53,0,23,1
+1051,Génie Civil,L3,9.55,57.66,3,26,0
+1052,Génie Industriel,L2,10.17,86.41,5,22,0
+1053,Génie Informatique,L3,8.96,80.01,2,17,0
+1054,Génie Civil,L2,14.1,86.56,3,25,1
+1055,Génie Informatique,M1,7.42,88.49,2,19,0
+1056,Télécommunications,L2,13.85,98.77,4,21,1
+1057,Génie Electrique,L2,15.13,78.68,4,23,1
+1058,Génie Industriel,L1,13.61,67.08,4,23,1
+1059,Génie Electrique,L2,14.14,82.42,1,19,1
+1060,Génie Informatique,L1,14.28,53.42,2,20,1
+1061,Génie Industriel,M2,9.15,94.87,1,26,0
+1062,Génie Electrique,L1,16.3,55.97,3,23,1
+1063,Génie Civil,M1,10.62,66.39,1,24,0
+1064,Génie Mécanique,L1,11.8,90.79,3,18,1
+1065,Génie Informatique,M2,11.0,79.87,3,25,0
+1066,Génie Electrique,M1,13.47,69.68,3,23,1
+1067,Génie Informatique,L3,10.39,73.67,5,24,0
+1068,SDIA,L3,12.2,92.73,1,22,1
+1069,Génie Informatique,L1,8.29,67.0,5,22,0
+1070,Génie Industriel,L1,15.49,93.48,2,25,1
+1071,SDIA,M2,14.01,54.41,1,20,1
+1072,Génie Industriel,M2,11.12,88.84,2,27,0
+1073,Génie Mécanique,L2,10.59,92.38,2,27,0
+1074,SDIA,M2,13.93,59.09,3,21,1
+1075,Génie Civil,L2,9.88,71.52,1,25,0
+1076,Génie Informatique,M1,12.38,58.27,2,17,0
+1077,Génie Electrique,L1,15.48,85.33,4,20,1
+1078,Télécommunications,M1,9.57,76.77,2,23,0
+1079,Génie Informatique,M2,13.11,81.77,4,27,1
+1080,Génie Informatique,M1,12.95,59.82,1,25,0
+1081,Génie Mécanique,M1,11.71,60.59,5,27,0
+1082,Génie Civil,M1,10.49,52.07,1,26,0
+1083,Télécommunications,M2,15.64,66.1,5,22,1
+1084,SDIA,M1,10.21,77.99,5,24,0
+1085,SDIA,L2,6.56,92.9,1,25,0
+1086,SDIA,M2,13.92,83.35,2,26,1
+1087,Génie Industriel,M1,8.4,71.77,0,20,0
+1088,Génie Industriel,M2,14.08,97.66,2,17,1
+1089,Génie Electrique,L3,16.0,85.96,2,24,1
+1090,Télécommunications,L2,13.89,96.51,3,18,1
+1091,SDIA,M1,15.21,76.38,3,27,1
+1092,Génie Industriel,L3,18.06,62.95,2,17,1
+1093,Génie Electrique,L3,14.9,52.64,4,23,1
+1094,Génie Civil,M2,12.99,86.3,5,26,1
+1095,Génie Electrique,L3,16.9,56.07,3,25,1
+1096,Génie Industriel,L2,17.26,65.14,2,27,1
+1097,Génie Mécanique,L2,17.31,76.62,0,25,1
+1098,Génie Mécanique,L1,10.52,78.22,4,19,0
+1099,SDIA,L2,7.94,80.03,1,22,0
+1100,Génie Mécanique,L3,10.34,58.31,2,23,0
+1101,SDIA,L2,14.11,68.99,2,26,1
+1102,SDIA,M2,12.48,80.86,5,25,1
+1103,Génie Industriel,L1,11.38,98.49,4,18,1
+1104,Génie Mécanique,L3,13.68,86.38,3,24,1
+1105,SDIA,L1,7.59,96.13,3,23,0
+1106,Télécommunications,L3,12.42,88.11,3,20,1
+1107,Génie Civil,M2,15.36,79.59,1,18,1
+1108,Génie Electrique,L1,13.65,59.6,4,24,1
+1109,Génie Electrique,M1,14.08,83.33,4,27,1
+1110,Génie Industriel,L3,16.79,81.17,3,21,1
+1111,Génie Mécanique,M1,11.8,80.12,3,22,0
+1112,Génie Mécanique,L1,10.04,74.49,5,27,0
+1113,SDIA,M1,15.57,76.43,0,23,1
+1114,Génie Informatique,M1,15.51,66.72,0,26,1
+1115,SDIA,L1,13.67,75.97,2,17,1
+1116,Génie Civil,M2,11.52,59.88,2,24,0
+1117,Télécommunications,M1,12.0,90.26,4,20,1
+1118,Génie Electrique,M1,8.17,59.29,4,25,0
+1119,SDIA,M2,15.34,54.25,1,17,1
+1120,Génie Informatique,M1,15.23,71.81,1,27,1
+1121,Génie Informatique,M1,8.06,82.92,0,18,0
+1122,SDIA,M1,14.6,71.89,2,22,1
+1123,Génie Industriel,L2,13.21,63.84,0,27,0
+1124,Génie Electrique,M2,8.93,77.91,0,26,0
+1125,Génie Industriel,M1,8.38,67.35,2,27,0
+1126,Télécommunications,M2,13.12,96.64,1,17,1
+1127,Génie Informatique,L3,10.81,96.13,5,20,0
+1128,Génie Informatique,L3,17.46,75.12,5,24,1
+1129,Génie Civil,M1,14.86,66.39,5,26,1
+1130,Télécommunications,M2,13.42,86.86,2,21,1
+1131,Génie Informatique,M2,13.57,51.84,3,25,0
+1132,Télécommunications,M2,15.99,73.74,3,27,1
+1133,Génie Electrique,L2,14.54,66.82,3,27,1
+1134,Génie Mécanique,L3,13.5,96.03,4,22,1
+1135,Génie Informatique,M2,9.06,50.6,1,17,0
+1136,Génie Civil,M2,20.0,77.64,1,22,1
+1137,Génie Electrique,L2,8.69,87.03,4,22,0
+1138,SDIA,L2,11.06,74.25,0,22,0
+1139,Télécommunications,M2,7.04,54.27,5,24,0
+1140,SDIA,L1,13.62,98.62,3,22,1
+1141,Génie Industriel,M2,12.45,75.9,5,21,1
+1142,Génie Electrique,M2,14.3,80.71,3,27,1
+1143,SDIA,L2,6.78,61.83,5,18,0
+1144,Génie Informatique,L2,15.34,74.17,0,20,1
+1145,Télécommunications,M2,9.58,71.46,5,26,0
+1146,Génie Mécanique,M2,11.55,53.74,5,21,0
+1147,Génie Electrique,M2,14.79,55.31,2,26,1
+1148,Génie Informatique,L2,12.78,91.87,5,20,1
+1149,Génie Civil,M2,13.0,61.99,2,18,0
+1150,Génie Industriel,M2,14.4,59.75,1,23,1
+1151,Télécommunications,M1,13.29,75.25,4,26,1
+1152,Génie Electrique,L1,10.98,88.44,5,26,0
+1153,Génie Electrique,L3,11.5,53.1,1,18,0
+1154,Génie Mécanique,L1,12.64,78.84,2,17,1
+1155,Génie Mécanique,M1,9.31,55.96,5,21,0
+1156,Génie Civil,L3,14.99,51.82,5,17,1
+1157,Génie Industriel,M2,12.87,52.64,0,17,0
+1158,Génie Civil,M1,12.22,91.71,1,17,1
+1159,Génie Informatique,M2,15.58,55.9,3,22,1
+1160,Génie Informatique,L2,11.64,52.26,3,25,0
+1161,Génie Civil,M1,11.45,71.89,0,26,0
+1162,Génie Industriel,L2,10.55,92.2,2,27,0
+1163,Génie Civil,M1,13.03,63.12,3,17,1
+1164,Génie Industriel,M1,12.93,71.09,3,21,1
+1165,Génie Industriel,L2,10.0,52.0,4,25,0
+1166,SDIA,L3,11.47,72.45,1,25,0
+1167,Télécommunications,L1,10.02,78.88,2,17,0
+1168,Génie Industriel,M2,9.89,78.55,5,24,0
+1169,Génie Mécanique,M1,6.81,66.62,1,17,0
+1170,Génie Industriel,M2,11.31,65.78,2,24,0
+1171,Génie Industriel,L2,6.89,55.33,3,17,0
+1172,Génie Industriel,M2,10.61,68.34,4,21,0
+1173,SDIA,L2,10.16,54.97,1,24,0
+1174,SDIA,M2,15.16,88.33,3,22,1
+1175,Génie Informatique,L1,8.96,98.31,2,25,0
+1176,SDIA,L1,9.72,98.5,1,17,0
+1177,Génie Mécanique,L1,10.86,93.25,5,25,0
+1178,Génie Mécanique,L1,10.26,80.04,1,17,0
+1179,SDIA,L1,16.11,85.04,3,26,1
+1180,Génie Civil,L1,8.58,64.26,1,26,0
+1181,Télécommunications,L2,10.86,81.54,5,19,0
+1182,SDIA,M1,13.0,72.78,4,17,1
+1183,Génie Industriel,M2,14.64,74.1,4,19,1
+1184,Génie Electrique,L1,10.86,87.89,3,27,0
+1185,Télécommunications,L2,6.25,64.1,2,18,0
+1186,Télécommunications,L2,11.55,65.9,3,18,0
+1187,Génie Mécanique,L2,16.06,96.23,4,25,1
+1188,Télécommunications,M1,12.85,52.81,0,24,0
+1189,SDIA,M2,12.71,74.28,0,17,0
+1190,Génie Industriel,M1,8.81,95.64,1,20,0
+1191,Génie Industriel,L3,8.5,80.52,5,17,0
+1192,Génie Informatique,L2,12.05,77.32,1,17,0
+1193,Génie Industriel,L3,7.72,62.49,0,20,0
+1194,Génie Industriel,L1,14.34,67.16,4,18,1
+1195,Génie Mécanique,L1,9.46,92.6,1,19,0
+1196,Génie Industriel,M1,11.93,77.96,3,27,0
+1197,Génie Informatique,M2,6.34,75.74,5,25,0
+1198,Génie Electrique,L3,10.82,54.98,3,18,0
+1199,SDIA,M2,8.44,50.8,5,20,0
+1200,Génie Mécanique,M1,5.03,98.18,4,17,0
+1201,Génie Electrique,L1,13.63,68.85,1,18,1
+1202,Génie Mécanique,M2,16.92,80.16,5,21,1
+1203,Génie Civil,M2,15.39,53.99,3,26,1
+1204,Télécommunications,L1,14.05,84.16,1,17,1
+1205,Génie Civil,L3,10.76,96.63,1,27,0
+1206,Génie Industriel,L1,14.42,78.78,3,23,1
+1207,Génie Electrique,M2,15.67,56.31,0,20,1
+1208,Génie Industriel,L3,12.41,79.09,5,22,1
+1209,Télécommunications,L3,8.45,88.32,3,24,0
+1210,Génie Mécanique,L1,10.5,70.32,4,22,0
+1211,Télécommunications,M2,17.11,93.99,2,18,1
+1212,Génie Informatique,M1,11.78,82.43,3,17,0
+1213,Télécommunications,M2,2.03,94.96,1,24,0
+1214,Génie Informatique,L2,7.59,81.18,1,24,0
+1215,Télécommunications,M1,10.73,56.56,3,25,0
+1216,SDIA,L3,15.11,65.48,2,22,1
+1217,Génie Informatique,M1,11.18,60.09,3,17,0
+1218,Génie Electrique,L3,15.16,95.44,2,25,1
+1219,Génie Industriel,L3,10.42,88.02,2,19,0
+1220,Génie Industriel,M1,6.11,83.82,4,27,0
+1221,Génie Civil,L3,10.53,65.05,5,22,0
+1222,Génie Industriel,L3,13.03,59.2,1,26,0
+1223,Génie Mécanique,L2,12.79,87.82,1,26,1
+1224,SDIA,M2,8.23,73.71,2,27,0
+1225,Télécommunications,M2,10.95,61.29,1,25,0
+1226,Génie Civil,L2,20.0,80.83,0,27,1
+1227,Génie Mécanique,M1,8.3,52.02,2,19,0
+1228,Génie Mécanique,L1,13.98,66.31,1,21,1
+1229,Génie Informatique,L1,5.71,73.43,0,21,0
+1230,Génie Industriel,L1,14.59,57.4,4,26,1
+1231,Génie Electrique,L2,9.32,99.23,1,23,0
+1232,Génie Electrique,L2,13.21,60.45,0,20,0
+1233,Génie Civil,L3,8.13,56.52,3,27,0
+1234,SDIA,L1,12.87,60.18,5,20,1
+1235,Génie Electrique,M1,9.27,88.45,3,23,0
+1236,Télécommunications,M1,9.85,71.28,0,25,0
+1237,Génie Electrique,L1,13.33,78.27,2,27,1
+1238,Génie Civil,L1,10.71,51.05,2,20,0
+1239,Génie Electrique,L1,13.14,51.72,1,20,0
+1240,Télécommunications,L2,11.43,72.29,3,22,0
+1241,Génie Informatique,L2,12.2,90.83,2,22,1
+1242,SDIA,L2,13.34,94.26,2,23,1
+1243,Génie Civil,M2,10.95,54.34,3,17,0
+1244,Génie Informatique,M1,9.01,76.92,4,27,0
+1245,Génie Informatique,M1,10.4,95.66,2,19,0
+1246,Génie Informatique,L3,15.59,69.4,5,25,1
+1247,Génie Mécanique,L2,12.35,91.48,0,22,1
+1248,SDIA,M2,9.47,56.68,1,22,0
+1249,Génie Industriel,M2,13.2,96.77,2,21,1
+1250,SDIA,M1,13.4,87.57,5,27,1
+1251,Génie Mécanique,L2,13.56,97.07,5,19,1
+1252,Génie Industriel,L3,9.07,83.83,2,27,0
+1253,SDIA,L2,9.95,68.17,4,21,0
+1254,Génie Informatique,L1,9.97,96.91,0,17,0
+1255,Génie Civil,L2,10.92,63.78,1,19,0
+1256,Génie Industriel,L1,13.62,66.61,2,20,1
+1257,Télécommunications,L1,12.89,85.04,1,21,1
+1258,Télécommunications,L3,13.13,88.27,3,26,1
+1259,Génie Electrique,M1,16.06,96.47,5,25,1
+1260,Génie Industriel,L2,14.07,60.24,5,20,1
+1261,Génie Civil,L1,11.57,89.9,2,19,0
+1262,Génie Mécanique,L2,8.45,86.93,2,26,0
+1263,Génie Informatique,M1,9.86,53.19,3,17,0
+1264,Génie Electrique,M1,11.21,69.36,4,26,0
+1265,Télécommunications,M2,14.49,64.14,2,22,1
+1266,Génie Mécanique,M1,11.92,65.22,5,23,0
+1267,Génie Mécanique,L3,10.03,99.15,1,26,0
+1268,Génie Informatique,L1,9.8,82.14,0,24,0
+1269,Génie Industriel,M2,11.79,85.88,1,17,0
+1270,Télécommunications,L3,14.67,98.83,4,20,1
+1271,Génie Civil,L2,16.77,68.86,0,27,1
+1272,Génie Mécanique,L1,11.38,90.09,1,21,0
+1273,Génie Informatique,M1,11.87,71.73,1,18,0
+1274,Génie Civil,L1,8.36,93.48,3,17,0
+1275,Génie Industriel,L2,17.82,59.03,4,24,1
+1276,Télécommunications,M2,7.8,97.38,5,22,0
+1277,Génie Industriel,M2,15.51,60.94,3,21,1
+1278,Génie Mécanique,M2,10.9,66.31,0,25,0
+1279,Génie Civil,M1,10.2,87.81,5,27,0
+1280,Génie Civil,L3,8.67,69.69,3,27,0
+1281,Génie Civil,L3,19.23,80.41,4,18,1
+1282,Génie Mécanique,L1,12.66,72.23,2,26,0
+1283,Génie Mécanique,M1,12.06,87.12,2,24,1
+1284,Génie Industriel,M2,14.66,61.42,0,27,1
+1285,Génie Electrique,M2,10.05,52.92,2,26,0
+1286,Génie Industriel,L2,12.01,65.0,3,25,0
+1287,Télécommunications,L2,12.17,73.72,0,17,0
+1288,Génie Informatique,M2,10.46,58.4,5,23,0
+1289,Génie Civil,M2,15.6,67.74,4,24,1
+1290,Génie Electrique,M1,11.34,70.0,0,19,0
+1291,Génie Informatique,L3,7.34,52.87,5,20,0
+1292,Génie Electrique,L2,11.1,79.17,0,19,0
+1293,SDIA,L3,12.75,94.22,1,23,1
+1294,Génie Industriel,M1,9.32,57.59,1,25,0
+1295,Génie Mécanique,M2,9.56,79.89,0,19,0
+1296,Génie Civil,L3,10.36,83.24,2,22,0
+1297,Génie Industriel,M2,15.66,70.97,1,24,1
+1298,Génie Informatique,M2,10.54,85.05,4,22,0
+1299,SDIA,L1,16.29,70.54,5,18,1
+1300,SDIA,L3,10.16,75.23,3,23,0
+1301,SDIA,L3,12.98,50.37,1,18,0
+1302,Génie Informatique,M2,10.66,84.59,0,18,0
+1303,Génie Informatique,M1,14.26,83.07,2,18,1
+1304,Génie Informatique,L1,8.65,51.92,3,27,0
+1305,Génie Informatique,M2,14.23,68.41,5,17,1
+1306,SDIA,L2,12.34,98.95,5,27,1
+1307,SDIA,L2,10.08,71.04,1,17,0
+1308,Génie Electrique,L1,11.5,75.1,5,23,0
+1309,Génie Industriel,M1,16.6,95.5,5,21,1
+1310,Génie Civil,M2,12.41,85.86,2,27,1
+1311,Génie Mécanique,L3,9.89,79.1,2,19,0
+1312,SDIA,L1,8.39,89.89,2,17,0
+1313,Génie Mécanique,M1,13.52,93.22,0,27,1
+1314,Génie Industriel,L3,12.59,72.84,5,26,1
+1315,Génie Industriel,L2,14.09,73.76,5,22,1
+1316,Génie Mécanique,L2,7.61,69.3,5,27,0
+1317,SDIA,L3,8.48,98.34,4,17,0
+1318,Génie Mécanique,L1,15.44,84.86,2,25,1
+1319,Génie Electrique,L2,12.99,54.16,3,18,0
+1320,Télécommunications,M2,13.6,93.15,1,17,1
+1321,SDIA,L3,9.11,74.03,3,23,0
+1322,SDIA,L3,9.06,53.44,0,22,0
+1323,Génie Civil,L2,14.97,77.49,0,22,1
+1324,Génie Informatique,L1,15.12,70.86,5,21,1
+1325,Télécommunications,M2,8.74,93.89,3,27,0
+1326,Génie Industriel,L1,8.16,60.2,5,20,0
+1327,SDIA,M1,11.67,91.32,4,27,1
+1328,Génie Mécanique,M1,9.6,77.88,0,20,0
+1329,Télécommunications,L2,9.54,52.73,0,19,0
+1330,Génie Civil,L2,8.25,98.59,3,26,0
+1331,Génie Industriel,L2,10.59,75.63,0,24,0
+1332,Génie Informatique,M1,8.54,64.54,4,23,0
+1333,Génie Informatique,L1,8.71,73.47,4,25,0
+1334,Génie Civil,L1,12.9,92.89,4,17,1
+1335,Génie Civil,L2,11.83,65.25,1,23,0
+1336,Génie Mécanique,M2,13.45,59.63,4,26,1
+1337,SDIA,L1,7.05,56.45,4,20,0
+1338,Génie Informatique,M1,12.03,64.89,1,23,0
+1339,Génie Industriel,L3,18.23,89.0,5,17,1
+1340,Télécommunications,L3,10.88,73.58,2,21,0
+1341,Génie Industriel,L3,14.47,61.37,0,19,1
+1342,Génie Electrique,M2,14.45,58.31,4,21,1
+1343,Génie Electrique,L2,14.6,66.64,0,20,1
+1344,Génie Civil,M1,12.5,97.0,3,18,1
+1345,Génie Mécanique,M2,13.7,67.15,0,27,1
+1346,Génie Electrique,M1,14.1,99.41,5,20,1
+1347,Génie Informatique,M1,13.91,74.26,1,19,1
+1348,Génie Industriel,L2,8.65,58.96,0,17,0
+1349,Génie Industriel,L3,6.88,94.56,0,26,0
+1350,Génie Civil,L2,7.34,73.02,0,24,0
+1351,SDIA,M2,11.19,85.48,2,21,0
+1352,SDIA,M2,13.78,99.19,2,20,1
+1353,Télécommunications,M2,8.69,52.51,3,26,0
+1354,Génie Civil,L2,14.77,54.83,1,21,1
+1355,Télécommunications,M1,10.49,86.02,0,20,0
+1356,SDIA,M1,10.52,64.09,0,19,0
+1357,Génie Civil,L1,9.49,59.22,0,21,0
+1358,Génie Civil,M2,6.35,51.97,0,20,0
+1359,Génie Civil,M1,12.69,51.09,2,17,0
+1360,SDIA,L1,17.14,88.72,5,19,1
+1361,Télécommunications,M1,11.81,56.72,5,26,0
+1362,Télécommunications,M2,6.45,73.39,3,26,0
+1363,Génie Civil,L3,14.34,80.29,4,24,1
+1364,Génie Electrique,M2,7.13,71.42,1,23,0
+1365,Génie Mécanique,L2,8.37,51.36,5,18,0
+1366,SDIA,M1,11.28,89.18,0,17,0
+1367,Génie Mécanique,M1,12.37,50.53,5,19,0
+1368,Génie Mécanique,L2,8.97,88.09,3,21,0
+1369,Télécommunications,L2,11.17,94.67,4,26,0
+1370,Télécommunications,L3,14.15,71.64,5,27,1
+1371,Génie Electrique,M1,14.56,76.78,3,17,1
+1372,Génie Mécanique,M1,15.75,73.85,2,19,1
+1373,Génie Mécanique,L3,17.73,69.46,4,19,1
+1374,Génie Civil,L1,14.43,94.37,3,21,1
+1375,Télécommunications,L3,11.35,94.7,5,19,1
+1376,Génie Mécanique,M2,14.58,66.79,2,25,1
+1377,Génie Industriel,M1,13.4,80.75,3,17,1
+1378,Génie Electrique,L2,13.52,96.35,3,20,1
+1379,Génie Industriel,M2,12.53,98.1,5,26,1
+1380,Génie Industriel,M1,9.26,75.45,4,26,0
+1381,SDIA,L3,8.92,72.64,2,20,0
+1382,SDIA,M2,11.71,63.93,0,17,0
+1383,Génie Electrique,M1,12.45,97.94,1,18,1
+1384,Génie Industriel,L1,9.96,57.14,4,27,0
+1385,Génie Mécanique,L1,13.27,78.99,2,17,1
+1386,Télécommunications,L2,18.24,64.13,3,22,1
+1387,Génie Electrique,M1,6.77,63.95,2,19,0
+1388,Génie Civil,L1,13.75,70.25,1,23,1
+1389,Génie Industriel,L3,11.8,99.94,5,21,1
+1390,Génie Electrique,M1,13.35,52.75,1,25,0
+1391,Génie Informatique,L3,10.71,78.93,0,23,0
+1392,Génie Informatique,L3,11.56,54.13,0,20,0
+1393,SDIA,L1,12.39,57.73,1,21,0
+1394,Télécommunications,M1,11.1,71.98,4,21,0
+1395,Génie Mécanique,M2,7.44,75.52,4,27,0
+1396,Télécommunications,L1,11.3,62.94,3,21,0
+1397,Télécommunications,L1,7.75,65.82,0,26,0
+1398,Télécommunications,M1,13.96,54.35,3,25,1
+1399,Télécommunications,M1,6.4,65.16,0,26,0
+1400,Génie Civil,L3,15.09,98.33,1,19,1
+1401,Génie Civil,M1,13.29,97.24,4,22,1
+1402,SDIA,L3,13.3,66.74,4,24,1
+1403,Génie Electrique,L1,5.51,78.54,1,27,0
+1404,Génie Informatique,L2,11.01,95.48,3,25,0
+1405,Télécommunications,M2,15.46,50.31,3,23,1
+1406,SDIA,L1,10.44,90.53,2,19,0
+1407,Génie Electrique,M1,8.77,97.42,0,17,0
+1408,Génie Informatique,M2,10.09,54.57,3,20,0
+1409,Génie Industriel,L2,11.8,58.07,1,22,0
+1410,Génie Mécanique,L2,9.45,98.04,3,19,0
+1411,Génie Civil,L3,15.7,76.88,4,17,1
+1412,Génie Industriel,M2,11.81,50.71,0,22,0
+1413,Génie Informatique,L3,10.33,62.88,5,17,0
+1414,Génie Industriel,L1,8.1,72.5,2,25,0
+1415,Génie Mécanique,M2,13.45,84.65,0,27,1
+1416,SDIA,L1,13.38,86.66,4,17,1
+1417,Génie Informatique,L3,9.62,99.77,4,22,0
+1418,Génie Industriel,M2,5.29,64.38,4,17,0
+1419,Génie Civil,L3,13.23,76.91,4,23,1
+1420,Génie Civil,M2,11.44,76.67,1,19,0
+1421,Génie Electrique,L3,13.01,70.28,2,22,1
+1422,Génie Industriel,L2,17.87,58.46,5,23,1
+1423,Télécommunications,L3,11.92,98.87,4,17,1
+1424,Génie Industriel,L2,10.46,92.67,4,17,0
+1425,SDIA,L3,8.56,74.92,3,21,0
+1426,Génie Informatique,M2,11.06,80.16,2,22,0
+1427,Génie Informatique,M2,12.48,61.36,0,25,0
+1428,SDIA,M2,12.16,77.19,2,17,0
+1429,Génie Industriel,M1,17.17,84.75,2,20,1
+1430,SDIA,L1,13.5,75.76,5,26,1
+1431,Génie Mécanique,M2,11.6,99.51,2,24,1
+1432,SDIA,L2,9.88,80.57,5,26,0
+1433,Génie Civil,M2,12.8,68.55,4,25,1
+1434,SDIA,M1,9.28,88.61,4,19,0
+1435,Génie Informatique,L2,12.54,58.52,1,27,0
+1436,Génie Civil,M1,13.46,69.23,5,18,1
+1437,Génie Informatique,L2,11.35,67.35,5,20,0
+1438,Génie Electrique,L3,10.11,71.59,0,18,0
+1439,Télécommunications,L1,5.44,89.09,3,17,0
+1440,Génie Informatique,L1,15.43,74.21,2,19,1
+1441,Génie Civil,M1,13.21,89.7,0,23,1
+1442,Génie Electrique,L1,13.28,78.82,5,17,1
+1443,Génie Informatique,M1,7.32,67.1,0,18,0
+1444,Génie Mécanique,M1,16.14,90.5,1,17,1
+1445,SDIA,M1,10.6,61.91,3,24,0
+1446,Télécommunications,L1,11.13,61.22,5,21,0
+1447,Génie Informatique,M1,8.79,75.23,5,24,0
+1448,Génie Electrique,L1,6.64,63.04,2,19,0
+1449,Génie Mécanique,M1,15.47,50.45,3,23,1
+1450,Génie Industriel,M2,15.86,82.41,1,24,1
+1451,Génie Electrique,M1,11.5,75.55,4,22,0
+1452,SDIA,L2,9.96,72.28,0,23,0
+1453,Génie Electrique,M1,10.87,98.35,2,18,0
+1454,Génie Mécanique,L3,10.95,78.56,5,24,0
+1455,Génie Electrique,M1,8.4,93.17,4,21,0
+1456,Génie Mécanique,L2,11.12,56.97,1,23,0
+1457,Génie Informatique,L2,12.46,78.46,3,17,1
+1458,Génie Mécanique,L1,15.05,93.4,0,21,1
+1459,Génie Mécanique,M2,12.04,79.16,2,17,0
+1460,Télécommunications,M1,7.27,85.9,5,24,0
+1461,Génie Mécanique,L1,13.06,68.6,5,20,1
+1462,Génie Mécanique,M2,11.23,54.62,4,20,0
+1463,Génie Industriel,M1,16.11,72.9,4,18,1
+1464,Génie Informatique,L3,16.29,69.72,0,21,1
+1465,SDIA,M1,16.39,93.35,3,17,1
+1466,Télécommunications,L2,10.32,62.2,1,25,0
+1467,Génie Industriel,L2,17.97,98.34,3,21,1
+1468,Génie Civil,L3,13.05,97.91,3,22,1
+1469,Génie Informatique,L1,16.88,62.38,3,18,1
+1470,Génie Informatique,M2,10.49,67.4,0,26,0
+1471,Génie Civil,M1,11.1,94.78,0,26,0
+1472,SDIA,L2,12.82,98.33,1,17,1
+1473,Génie Mécanique,L1,12.46,72.17,3,20,0
+1474,Génie Industriel,L3,15.76,66.05,0,23,1
+1475,Génie Electrique,L2,11.3,76.3,1,22,0
+1476,Télécommunications,L3,15.49,84.39,5,26,1
+1477,Génie Electrique,M1,14.2,63.67,1,17,1
+1478,Génie Civil,M2,11.36,86.82,3,17,0
+1479,Génie Informatique,L2,13.96,52.58,2,24,1
+1480,SDIA,L2,10.58,52.46,3,20,0
+1481,Génie Informatique,M1,19.05,69.31,2,21,1
+1482,Télécommunications,L1,4.01,67.67,1,23,0
+1483,Génie Informatique,M2,14.02,65.78,5,24,1
+1484,Génie Informatique,L2,6.71,74.55,5,26,0
+1485,Télécommunications,M2,11.32,66.04,0,23,0
+1486,Génie Industriel,L2,11.74,59.61,5,18,0
+1487,Génie Industriel,M2,16.52,65.47,4,20,1
+1488,Télécommunications,L3,9.92,98.75,1,26,0
+1489,SDIA,L2,15.92,70.56,0,17,1
+1490,Génie Civil,M2,8.46,72.24,5,26,0
+1491,Génie Informatique,L1,16.04,78.83,1,25,1
+1492,SDIA,L3,10.58,99.17,3,19,0
+1493,Génie Informatique,L3,12.22,62.08,5,19,0
+1494,Génie Civil,L1,10.99,84.06,2,26,0
+1495,Génie Industriel,M2,15.85,85.8,1,25,1
+1496,SDIA,M1,15.26,80.37,0,26,1
+1497,Génie Mécanique,L1,13.33,54.43,3,19,0
+1498,Génie Mécanique,M2,8.54,83.84,4,24,0
+1499,Génie Mécanique,L1,9.85,53.2,3,18,0
+1500,Génie Industriel,L1,8.91,79.81,5,19,0
